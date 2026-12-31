@@ -1,0 +1,235 @@
+/* 1. VARIABLE */
+:root {
+    --primary-color: #008080;
+    --primary-dark: #00515A;
+    --secondary-color: #1A252C;
+    --accent-color: #FF9800;
+    --bg-light: #F4F7F6;
+    --white: #FFFFFF;
+    --text-muted: #666666;
+    --border-color: #E0E0E0;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.15);
+    --transition-fast: all 0.3s ease;
+}
+
+/* 2. CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--secondary-color);
+    background-color: var(--bg-light);
+    padding: 35px 15px;
+}
+
+/* 3. CONTAINER UTAMA */
+body > center,
+body > div {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    padding: 25px 40px;
+    background-color: var(--white);
+}
+
+/* 4. HEADER BIODATA */
+body > center {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 40px 30px;
+    border-radius: 12px 12px 0 0;
+    box-shadow: var(--shadow-soft);
+}
+
+center img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--white);
+    padding: 3px;
+    margin-bottom: 12px;
+    transition: var(--transition-fast);
+}
+
+center img:hover {
+    transform: scale(1.05);
+}
+
+center h2 {
+    color: var(--white);
+    font-size: 28px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+center p {
+    color: var(--white);
+    font-size: 13px;
+    opacity: 0.95;
+}
+
+/* 5. GARIS PEMISAH */
+hr {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    border: none;
+    border-top: 1px solid var(--border-color);
+}
+
+/* 6. BAGIAN PROFIL DAN INFORMASI */
+body > div {
+    transition: var(--transition-fast);
+}
+
+/* 7. JUDUL SECTION */
+div h2 {
+    color: var(--primary-color);
+    font-size: 20px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--primary-color);
+    letter-spacing: 0.5px;
+}
+
+/* 8. PARAGRAF */
+div p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+/* 9. TULISAN TEBAL */
+strong {
+    color: var(--primary-dark);
+    font-size: 14px;
+}
+
+/* 10. DAFTAR KETERANGAN */
+ul {
+    padding-left: 22px;
+    margin-top: 10px;
+}
+
+li {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 8px;
+    padding-left: 3px;
+    text-align: justify;
+}
+
+li::marker {
+    color: var(--primary-color);
+}
+
+/* 11. BAGIAN PENGALAMAN */
+body > div p strong {
+    color: var(--primary-dark);
+}
+
+body > div p strong:hover {
+    color: var(--primary-color);
+}
+
+/* 12. BAGIAN AKHIR */
+body > div:last-of-type {
+    border-radius: 0 0 12px 12px;
+    padding-bottom: 40px;
+    margin-bottom: 20px;
+}
+
+/* 13. RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 12px 5px;
+    }
+
+    body > center,
+    body > div {
+        width: 100%;
+        padding: 20px;
+    }
+
+    center img {
+        width: 105px;
+        height: 105px;
+    }
+
+    center h2 {
+        font-size: 23px;
+    }
+
+    center p {
+        font-size: 11px;
+    }
+
+    div h2 {
+        font-size: 18px;
+    }
+
+    div p,
+    li {
+        font-size: 12px;
+    }
+}
+
+/* 14. Mengatur jarak antarbagian */
+body > div {
+    padding: 12px 40px;
+    margin: 0 auto;
+}
+
+/*15 Mengatur jarak judul */
+div h2 {
+    margin-bottom: 8px;
+    padding-bottom: 5px;
+}
+
+/*16 Mengatur jarak paragraf */
+div p {
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+/*17 Mengatur jarak daftar */
+ul {
+    margin-top: 5px;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 4px;
+    line-height: 1.5;
+}
+
+/*18 Mengatur jarak bagian terakhir */
+body > div:last-of-type {
+    padding-bottom: 20px;
+}
+
+/*19 Tampilan HP */
+@media screen and (max-width: 600px) {
+    body > div {
+        padding: 10px 18px;
+    }
+
+    div h2 {
+        margin-bottom: 6px;
+    }
+
+    div p,
+    li {
+        line-height: 1.4;
+    }
+}
+
