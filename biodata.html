@@ -9,59 +9,103 @@
 </head>
 
 <body>
-    <center>
-        <img src="foto.jpg.jpeg" alt="photo" width="100"><br>
-        <h2>Novita Arianti</h2>
-        <p>📞+123 43520 || 📧 noviitariaantii@gmail.com ||🏡 Banjarmasin, Kalimantan Selatan </p>
-    </center>
-    <hr width="700">
-    <!--Bagian Profil Utama-->
-    <div>
-        <h2>Profil Singkat</h2>
-        <p>Saya Novita Arianti merupakan mahasiswa Jurusan Administrasi Bisnis, Prodi Bisnis Digital Politeknik Negeri Banjarmasin. Saya orang yang cekatan,
-            disiplin, bertanggung jawab dan antusias dengan hal-hal baru. Saya mampu mengoperasikan perangkat perkantoran (Word/Excel), serta Canva untuk mendukung komunikasi tim yang rapi.</p>
-    </div>
-    <!--Bagian Riwayat Pendidikan-->
-    <div>
-        <h2>Riwayat Pendidikan</h2>
-        <p>SMKN 3 Banjarmasin - Akuntansi dan Keuangan Lembaga 2022-2025</p>
-        <p>Politeknik Negeri Banjarmasin - Bisnis Digital 2026-Sekarang</p>
-    </div>
-    <!--Pengalaman>-->
-    <div>
-        <h2>Pengalaman</h2>
-        <p>
-            <strong>Praktik Kerja Lapangan | PT. Cipta </strong>
-        </p>
-        <p>Oktober 2024 - Desember 2024</p>
-        <ul>
-            <li>Mempelajari prinsip dasar Akuntansi dan standar penyusuanan keuangan.</li>
-            <li>Menyusun Laporan Keuangan secara manual menggunakan Excel, juga menggunakan aplikasi seperti MYOB dan
-                Accurate Online. </li>
-            <li>Mempelajari bagaimana mengelola Administrasi Pajak serta mengaplikasikan aplikasi Perpajakan.</li>
-    </div>
-    <div>
-        <p>
-            <strong>Praktik Kerja Lapangan | Puskesmas</strong>
-        </p>
-        <p>Januari 2025 - Maret 2025</p>
-        <ul>
-            <li>Memberikan sambutan pertama yang ramah serta mengarahkan alur pelayanan pasien dengan tepat di
-                resepsionis.</li>
-            <li>Mengarsip dokumen pegawai</li>
-            <li>Merekapitulasi daftar gaji pegawai menggunakan Excel.</li>
-            <li>Melakukan survei terhadap pasien tentang bagaimana pelayanan yang telah didapat.</li>
-        </ul>
-    </div>
-    <div>
-        <h2>Keterampilan</h2>
-        <ul>
-            <li>Microsoft Word : Membuat dokumen, laporan, dan surat resmi dengan format rapi.</li>
-            <li>Microsoft Excel : data entry, rekap data, laporan</li>
-            <li>Canva : Menghasilkan desain menarik untuk media sosial, dan presentasi.</li>
-            <li>Manajemen Waktu : Terampil mengatur prioritas dan menyelesaikan tugas tepat waktu.</li>
-            <li>Komunikasi : Menyampaikan ide dan informasi secara jelas dan efektif.</li>
-        </ul>
-    </div>
+    <!-- BAGIAN HEADER & NAVIGASI GLOBAL -->
+    <header>
+        <div class="container">
+            <h1>Poliban DigiCraft Studio</h1>
+            <p>Solusi Transformasi Bisnis Digital Anda di Banjarmasin</p>
+            <nav>
+                <a href="biodata.html" class="active">Tentang Founder</a> |
+                <a href="index.html">Katalog Jasa & Paket Harga</a> |
+                <a href="kontak.html">Kontak & Pemesanan</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="cv-container">
+        <section class="cv-card">
+            <div class="cv-profile-header">
+                <img src="foto.jpg.jpeg" alt="photo" class="cv-avatar">
+                <h1>Novita Arianti</h1>
+
+                <div class="cv-contact-pills">
+                    <a href="tel:+12343520" class="contact-pill">
+                        <span class="pill-icon">📞</span> 0853********
+                    </a>
+                    <a href="mailto:noviitariaantii@gmail.com" class="contact-pill">
+                        <span class="pill-icon">✉️</span> noviitariaantii@gmail.com
+                    </a>
+                    <span class="contact-pill">
+                        <span class="pill-icon">🏡</span> Banjarmasin, Kalimantan Selatan
+                    </span>
+                </div>
+            </div>
+            </div>
+
+            <hr class="cv-divider">
+
+            <!--Bagian Profil Utama-->
+            <div class="cv-about">
+
+                <h2>Profil Singkat</h2>
+                <p>Saya Novita Arianti merupakan mahasiswa Jurusan Administrasi Bisnis, Prodi Bisnis Digital Politeknik
+                    Negeri Banjarmasin. Saya orang yang disiplin, bertanggung jawab dan antusias dengan hal-hal baru. Saya mampu mengoperasikan perangkat
+                    perkantoran (Word/Excel), serta Canva untuk mendukung kolaborasi yang efektif dan berminat untuk mengembangkan kemampuan bisnis digital.</p>
+            </div>
+        </section>
+
+        <section class="cv-card">
+            <!--Bagian Riwayat Pendidikan-->
+            <h2>Riwayat Pendidikan</h2>
+            <ul class="cv-list">
+                <li><strong>SMKN 3 Banjarmasin</strong> - Akuntansi dan Keuangan Lembaga 2022-2025</li>
+                <li><strong>Politeknik Negeri Banjarmasin</strong> - Bisnis Digital 2026-Sekarang</li>
+            </ul>
+        </section>
+
+        <section class="cv-card">
+            <!--Pengalaman>-->
+            <h2>Pengalaman</h2>
+
+            <Div class="exp-item">
+                <h3>Praktik Kerja Lapangan | PT. Cipta </h3>
+                <span class="exp-period">Oktober 2024 - Desember 2024</span>
+                <ul class="cv-list">
+                    <li>Mempelajari prinsip dasar Akuntansi dan standar penyusuanan keuangan.</li>
+                    <li>Menyusun Laporan Keuangan secara manual menggunakan Excel, juga menggunakan aplikasi seperti
+                        MYOB dan
+                        Accurate Online. </li>
+                    <li>Mempelajari bagaimana mengelola Administrasi Pajak serta mengaplikasikan aplikasi Perpajakan.
+                    </li>
+                </ul>
+            </Div>
+
+            <div class="exp-item">
+                <h3>Praktik Kerja Lapangan | Puskesmas</h3>
+                <span class="exp-period">Januari 2025 - Maret 2025</span>
+                <ul class="cv-list">
+                    <li>Memberikan sambutan pertama yang ramah serta mengarahkan alur pelayanan pasien dengan tepat di
+                        resepsionis.</li>
+                    <li>Mengarsip dokumen pegawai</li>
+                    <li>Merekapitulasi daftar gaji pegawai menggunakan Excel.</li>
+                    <li>Melakukan survei terhadap pasien tentang bagaimana pelayanan yang telah didapat.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="cv-card">
+            <h2>Keterampilan</h2>
+            <ul class="skill-grid">
+                <li><strong>Microsoft Word :</strong> Membuat dokumen, laporan, dan surat resmi dengan format rapi.</li>
+                <li><strong>Microsoft Excel :</strong> data entry, rekap data, laporan</li>
+                <li><strong>Canva :</strong> Menghasilkan desain menarik untuk media sosial, dan presentasi.</li>
+                <li><strong>Manajemen Wktu : </strong> Terampil mengatur prioritas dan menyelesaikan tugas tepat waktu.
+                </li>
+                <li><strong>Komunikasi : </strong> Menyampaikan ide dan informasi secara jelas dan efektif.</li>
+            </ul>
+        </section>
+    </main>
+
 </body>
+
 </html>
